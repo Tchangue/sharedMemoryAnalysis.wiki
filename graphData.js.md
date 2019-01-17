@@ -1,4 +1,4 @@
-## Graph.js
+## GraphData.js
 
 ### Prototype
 #### entrypoints: [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
