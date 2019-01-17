@@ -1,7 +1,7 @@
 ## Graph.js
 
 ### Prototype
-#### entrypoints: [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+#### entrypoints: [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array){:target="_blank" rel="noopener"}.
 #### data: [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) 
 #### interrupts: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object) 
 #### tasks: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
