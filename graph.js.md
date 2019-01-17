@@ -36,7 +36,7 @@ renders the graph
 #### addCallbackForAddedButtons [function()]
 registers callbacks for buttons to hide nodes or expand hidden nodes
 
-####addNode: [function()]
+#### addNode: [function()]
 adds a node in to the graph
 
 #### hasNode: [function( identifier, nodeType )]
@@ -67,10 +67,10 @@ gets all successors of a specified node in the graph
 gets all nodes that are in the current graph
 
 #### getNodesWithoutInEdges: [function()]
-gets all nodes that have not any ingoing edges
+gets all nodes that have no in-edges
 
 #### getNodesWithoutOutEdges: [function()]
-gets all nodes that have not any outgoing edges
+gets all nodes that have no out-edges
 
 #### removeNode: [function(nodeName, nodeType)]
 removes the node with the identifier `nodeName` and the type `nodeType` from the graph
@@ -88,3 +88,16 @@ remove edge between node with the identifier `source` and the type `sourceType` 
 
 
 [function()]:(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+
+***
+#### Graph: [construnctor()] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/constructor)
+constructor of the file graph.js
+
+#### addHideButtonOnFunctionsAndTasks [function(nodeTypes, nodeWithoutInEdges, nodeWithoutOutEdges)]
+adds button to hide nodes of type function and task and that have in-edges and out-edges. These nodes have not to be also nodes where in graph is focussed to.
+
+#### addExpandButtonOnPaths: [function()]
+adds button to expand hidden nodes between two other nodes
+
+#### customEdgePath: [function()]
+customs edges for nodes which some other nodes are hidden between
