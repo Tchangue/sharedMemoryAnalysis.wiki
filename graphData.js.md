@@ -19,7 +19,7 @@
 
 
 ***
-#### removeReadSymbolsThatAreAlsoCalled: [function()]
+#### removeReadSymbolsThatAreAlsoCalled: [function()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 removes all symbols that are also called.
 
 #### isEntryPoint: [function(item)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
@@ -32,7 +32,7 @@ checks if the string with the name `name` is an entrypoint.
 checks if the string with the name `symbol` is an entrypoint.
 
 #### computeReverseMapping: [function(callEdges)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-search for callers of a specified function
+searchs for callers of a specified function
 
 #### computeReachibility: [function(entrypoints, callEdges)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 computes the reachibility of a function to entrypoints.
@@ -49,38 +49,37 @@ checks if a data race occurs on a symbol.
 #### computeReachibilityOfSymbol: [function(symbol)]
 computes the reachibility of the symbol with the identifier `symbol`.
 
-#### computeUnreachableFunctions[function()]
+#### computeUnreachableFunctions[function()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 computes the unreachibility of functions.
 
 #### findInterruptFunction: [function(currentInterrupt)]
-find the name of the interrupt whose function equals to `currentInterrupt`.
+returns the name of the interrupt whose function equals to `currentInterrupt`.
 
 #### findTasksFromInterrupt: [function(currentInterrupt)]
-find tasks from a function whose entrypoint is the interrupt with the name `currentInterrupt`.
+returns tasks from a function whose entrypoint is the interrupt with the name `currentInterrupt`.
 
 #### findTasksForApplicationFunction: [function(applicationFunction)]
-find the task whose application function equals to `applicationFunction`.
+returns the task whose application function equals to `applicationFunction`.
 
 #### findApplicationFunctionForCurrentTask: [function(task)]
-find application functions of task with the name `task`.
+returns application functions of task with the name `task`.
 
 #### findTaskFromFunction_above: [function(func)]
-finds a task from a function which is above from the hierarchy.
+returns tasks from a function which is above from the hierarchy.
 
 #### findInterruptFromFunction: [function(currentFunction)]
-finds the interrupt (entrypoint) from the function `currentFunction`.
+returns the interrupt (entrypoint) from the function `currentFunction`.
 
 #### findInterruptFromTask: [function(task)]
-finds the interrupt (entrypoint) from the task `task`.
+returns the interrupt (entrypoint) reachables from the task `task`.
 
 #### findTaskActivationsForTask: [function(task)]
-finds functions that activates the task `task`.
+returns functions that activates the task `task`.
 
 #### findSymbolsWhereDataRaceIsPossibleFromFunction: [function(functionIdentifer)]
-finds symbols whe data races occurs with the taking the function with the identifier `functionIdentifer` as the starting point.
+returns symbols whe data races occurs with the taking the function with the identifier `functionIdentifer` as the starting point.
 
 #### findTasksFromTask: [function(task)]
-finds possible parent tasks from task `task`.
+returns possible parent tasks from task `task`.
 
 
-[function()]:(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
