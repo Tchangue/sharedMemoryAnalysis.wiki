@@ -9,7 +9,7 @@
 
 
 ***
-#### setWidth: [function()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+#### setWidth: [function()]
 set the width of the graph on the page.
 
 #### resize: [function(width, height)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
@@ -101,3 +101,5 @@ adds button to expand hidden nodes between two other nodes
 
 #### customEdgePath: [function()]
 customs edges for nodes which some other nodes are hidden between
+
+[function()]:(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
