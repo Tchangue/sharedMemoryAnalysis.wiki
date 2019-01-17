@@ -1,115 +1,86 @@
 ## Graph.js
 
 ### Prototype
-#### entrypoints:[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-#### data:[JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) 
+#### entrypoints: [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+#### data: [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) 
 #### interrupts: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object) 
-#### tasks:[Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
-#### tasksActivations:[Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
-#### f_call_s:[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-#### f_write_s:[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) 
-#### f_read_s: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object) 
-#### backWardEdges:[Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
-#### symbolsReadBy:[Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
-#### symbolsWrittenBy:[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-#### reachibilityInformation:[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) 
-#### possibleDataRacesOnSymbols:[Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
-#### unreachableFunctions:[Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
+#### tasks: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
+#### tasksActivations: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
+#### f_call_s: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+#### f_write_s: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) 
+#### f_read_s:  [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object) 
+#### backWardEdges: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
+#### symbolsReadBy: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
+#### symbolsWrittenBy: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+#### reachibilityInformation: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON) 
+#### possibleDataRacesOnSymbols: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
+#### unreachableFunctions: [Object](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Object)
 
 
 
 ***
-#### setWidth: [function()]
-set the width of the graph on the page.
+#### removeReadSymbolsThatAreAlsoCalled: [function()]
+removes all symbols that are also called.
 
-#### resize: [function(width, height)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-reset the width and the heigth of the graph on the page.
+#### isEntryPoint: [function(item)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+checks if the function with the name `item` is an entrypoint.
 
-#### scaleToContent: [function()]
-resets the scale of the graph on the page after a zoom in or a zoom out.
+#### isFunction: [function(name)]
+checks if the string with the name `name` is an entrypoint.
 
-#### clear: [function()]
-build a new graph without any nodes and edges.
+#### isSymbol: [function(symbol)]
+checks if the string with the name `symbol` is an entrypoint.
 
-#### internalIdentifier: [function(identifier, nodeType)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-set an internal idnetifier for a node befor adding it to the graph.
+#### computeReverseMapping: [function(callEdges)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+search for callers of a specified function
 
-#### externalIdentifier: [function(internalIdentifer)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-get the external identifier of an node through its internal identifier.
+#### computeReachibility: [function(entrypoints, callEdges)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+computes the reachibility of a function to entrypoints.
 
-#### getNodeType: [function(internalIdentifer)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-get the external identifier of an node through its internal identifier.
+#### computeReachibilityForSingleEntryPoint: [function(entrypoint, callEdges)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+computes the reachibility of a function to a single entrypoint.
 
-#### render: [function()]
-renders the graph
+#### computePossibleDataRacesOnSymbols: [function()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+computes data races on symbols that are written and/or read by functions.
 
-#### addCallbackForAddedButtons [function()]
-registers callbacks for buttons to hide nodes or expand hidden nodes
+#### isDataRacePossible: [function()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+checks if a data race occurs on a symbol.
 
-#### addNode: [function()]
-adds a node in to the graph
+#### computeReachibilityOfSymbol: [function(symbol)]
+computes the reachibility of the symbol with the identifier `symbol`.
 
-#### hasNode: [function( identifier, nodeType )]
-checks if the graph has the node of type `nodeType` with the identifer `identifier` 
+#### computeUnreachableFunctions[function()]
+computes the unreachibility of functions.
 
-#### setEdge: [function(sourceIdentifier, sourceNodeType, targetIdentifer, targetNodeType, options)]
-sets an edge between source node of type `sourceNodeType` and identifier `sourceIdentifier` and target of type `targetNodeType` and identifier `targetIdentifer` with eventually options `options`
+#### findInterruptFunction: [function(currentInterrupt)]
+find the name of the interrupt whose function equals to `currentInterrupt`.
 
-#### onNodeClick: [function()]
-callback for all nodes
+#### findTasksFromInterrupt: [function(currentInterrupt)]
+find tasks from a function whose entrypoint is the interrupt with the name `currentInterrupt`.
 
-#### onExpandClick: [function()]
-callback for all expands buttons between nodes
+#### findTasksForApplicationFunction: [function(applicationFunction)]
+find the task whose application function equals to `applicationFunction`.
 
-#### onHideClick: [function()]
-callback for all all buttons to hide node of type function or task in the graph
+#### findApplicationFunctionForCurrentTask: [function(task)]
+find application functions of task with the name `task`.
 
-#### zoomed: [function()]
-callback for zoom events in the graph
+#### findTaskFromFunction_above: [function(func)]
+finds a task from a function which is above from the hierarchy.
 
-#### getPredecessors: [function(nodeName, nodeType)]
-gets all predecessors of a specified node in the graph
+#### findInterruptFromFunction: [function(currentFunction)]
+finds the interrupt (entrypoint) from the function `currentFunction`.
 
-#### getSuccessors: [function(nodeName, nodeType)]
-gets all successors of a specified node in the graph
+#### findInterruptFromTask: [function(task)]
+finds the interrupt (entrypoint) from the task `task`.
 
-#### getNodes: [function()]
-gets all nodes that are in the current graph
+#### findTaskActivationsForTask: [function(task)]
+finds functions that activates the task `task`.
 
-#### getNodesWithoutInEdges: [function()]
-gets all nodes that have no in-edges
+#### findSymbolsWhereDataRaceIsPossibleFromFunction: [function(functionIdentifer)]
+finds symbols whe data races occurs with the taking the function with the identifier `functionIdentifer` as the starting point.
 
-#### getNodesWithoutOutEdges: [function()]
-gets all nodes that have no out-edges
+#### findTasksFromTask: [function(task)]
+finds possible parent tasks from task `task`.
 
-#### removeNode: [function(nodeName, nodeType)]
-removes the node with the identifier `nodeName` and the type `nodeType` from the graph
-
-#### removeNode: [function()]
-removes all pruned nodes from the graph
-
-#### hasEdge: [function(source, sourceType, target, targetType)]
-checks if the graph has an edge between node with the identifier `source` and the type `sourceType` and the node with the identifier `target` and the type `targetType`
-
-#### removeEdge: [function(source, sourceType, target, targetType)]
-remove edge between node with the identifier `source` and the type `sourceType` and the node with the identifier `target` and the type `targetType` from the graph
-
-
-
-
-[function()]:(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-
-***
-#### Graph: [construnctor()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/constructor)
-constructor of the file graph.js
-
-#### addHideButtonOnFunctionsAndTasks [function(nodeTypes, nodeWithoutInEdges, nodeWithoutOutEdges)]
-adds button to hide nodes of type function and task and that have in-edges and out-edges. These nodes have not to be also nodes where in graph is focussed to.
-
-#### addExpandButtonOnPaths: [function()]
-adds button to expand hidden nodes between two other nodes
-
-#### customEdgePath: [function()]
-customs edges for nodes which some other nodes are hidden between
 
 [function()]:(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
