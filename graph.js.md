@@ -90,7 +90,7 @@ remove edge between node with the identifier `source` and the type `sourceType` 
 [function()]:(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 
 ***
-#### Graph: [construnctor()] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/constructor)
+#### Graph: [construnctor()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/constructor)
 constructor of the file graph.js
 
 #### addHideButtonOnFunctionsAndTasks [function(nodeTypes, nodeWithoutInEdges, nodeWithoutOutEdges)]
