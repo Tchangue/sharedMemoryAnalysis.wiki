@@ -10,19 +10,19 @@
 
 ***
 #### setWidth: [function()]
-set the width of the graph on the page.
+sets the width of the graph on the page.
 
 #### resize: [function(width, height)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-reset the width and the heigth of the graph on the page.
+resets the width and the heigth of the graph on the page.
 
 #### scaleToContent: [function()]
 resets the scale of the graph on the page after a zoom in or a zoom out.
 
 #### clear: [function()]
-build a new graph without any nodes and edges.
+builds a new graph without any nodes and edges.
 
 #### internalIdentifier: [function(identifier, nodeType)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-set an internal idnetifier for a node befor adding it to the graph.
+sets an internal identifier for a node befor adding it to the graph.
 
 #### externalIdentifier: [function(internalIdentifer)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 get the external identifier of an node through its internal identifier.
