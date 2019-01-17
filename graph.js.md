@@ -30,7 +30,7 @@ get the external identifier of an node through its internal identifier.
 #### getNodeType: [function(internalIdentifer)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
 get the external identifier of an node through its internal identifier.
 
-####render: [function()]
+#### render: [function()]
 renders the graph
 
 #### addCallbackForAddedButtons [function()]
